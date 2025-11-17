@@ -1,0 +1,9 @@
+C:\Users\Devon\Desktop\.NET\PhilosophersDogsAndCarsLab_mpashibin\PhilosophersDogsAndCarsLab\bin\Debug\PhilosophersDogsAndCarsLab.exe
+C:\Users\Devon\Desktop\.NET\PhilosophersDogsAndCarsLab_mpashibin\PhilosophersDogsAndCarsLab\bin\Debug\PhilosophersDogsAndCarsLab.pdb
+C:\Users\Devon\Desktop\.NET\PhilosophersDogsAndCarsLab_mpashibin\PhilosophersDogsAndCarsLab\obj\Debug\PhilosophersDogsAndCarsLab.csproj.AssemblyReference.cache
+C:\Users\Devon\Desktop\.NET\PhilosophersDogsAndCarsLab_mpashibin\PhilosophersDogsAndCarsLab\obj\Debug\PhilosophersDogsAndCarsLab.Form1.resources
+C:\Users\Devon\Desktop\.NET\PhilosophersDogsAndCarsLab_mpashibin\PhilosophersDogsAndCarsLab\obj\Debug\PhilosophersDogsAndCarsLab.Properties.Resources.resources
+C:\Users\Devon\Desktop\.NET\PhilosophersDogsAndCarsLab_mpashibin\PhilosophersDogsAndCarsLab\obj\Debug\PhilosophersDogsAndCarsLab.csproj.GenerateResource.cache
+C:\Users\Devon\Desktop\.NET\PhilosophersDogsAndCarsLab_mpashibin\PhilosophersDogsAndCarsLab\obj\Debug\PhilosophersDogsAndCarsLab.csproj.CoreCompileInputs.cache
+C:\Users\Devon\Desktop\.NET\PhilosophersDogsAndCarsLab_mpashibin\PhilosophersDogsAndCarsLab\obj\Debug\PhilosophersDogsAndCarsLab.exe
+C:\Users\Devon\Desktop\.NET\PhilosophersDogsAndCarsLab_mpashibin\PhilosophersDogsAndCarsLab\obj\Debug\PhilosophersDogsAndCarsLab.pdb
